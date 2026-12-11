@@ -1,0 +1,6 @@
+{
+  "name": "VectorCalc",
+  "description": "Engineering calculator with complex numbers, matrix algebra and e^At exponentials, base conversion, Boolean simplification, and 2D/3D/complex plotting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

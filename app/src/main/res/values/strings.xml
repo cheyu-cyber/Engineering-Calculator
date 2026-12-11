@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">VectorCalc</string>
+    <string name="tab_calc">Calc</string>
+    <string name="tab_matrix">Matrix</string>
+    <string name="tab_logic">Base &amp; Logic</string>
+    <string name="tab_plot">Plot</string>
+    <string name="toggle_theme">Toggle light or dark theme</string>
+    <string name="history_button">Calculation history</string>
+    <string name="clear_all">Clear all</string>
+    <string name="copy_result">Copy result</string>
+</resources>
